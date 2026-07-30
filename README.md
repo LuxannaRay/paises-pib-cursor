@@ -1,6 +1,6 @@
 # Países, PIB y Registro de Acciones — Evaluación Final Módulo 7
 
-## Autor/a
+## Autora
 > ✏️ **Fernanda Aracelly Núñez Yáñez**
 
 ## URL del repositorio
