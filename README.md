@@ -1,10 +1,10 @@
 # Países, PIB y Registro de Acciones — Evaluación Final Módulo 7
 
 ## Autora
-> ✏️ **Fernanda Aracelly Núñez Yáñez**
+> ✏️ Fernanda Aracelly Núñez Yáñez
 
 ## URL del repositorio
-> ✏️ https://github.com/LuxannaRay/paises-pib-cursor.**
+> ✏️ https://github.com/LuxannaRay/paises-pib-cursor
 ## Objetivo de la aplicación
 Aplicación full stack que administra información de países, su PIB (2019 y 2020) y un
 registro de acciones realizadas sobre la tabla `paises` (inserciones y eliminaciones).
