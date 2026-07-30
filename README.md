@@ -153,17 +153,3 @@ proyecto-paises-cursor/
   "pib_2019": 23440,
   "pib_2020": 21610
 }
-```
-
----
-
-## Publicar en GitHub (para la entrega)
-
-1. Entra a [github.com](https://github.com) con tu cuenta.
-2. Crea un repositorio nuevo, **público**.
-3. Sube todas las carpetas (`backend/`, `frontend/`, `sql/`, `README.md`)
-   usando "uploading an existing file" desde la interfaz web.
-4. **No subas tu `.env` real** (con tu password), solo `.env.example`.
-5. Completa arriba en este mismo README los campos **Autor/a** y **URL del
-   repositorio** antes de subirlo (o edítalos directamente en GitHub
-   después de subir).
